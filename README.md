@@ -70,7 +70,3 @@
   or The Pokémon Company. All respective trademarks and
   copyrights belong to their owners.
 </p>
-
-<p align="center">
-  <em>Made with enthusiasm for the Pokémon community.</em>
-</p>
