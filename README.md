@@ -48,7 +48,7 @@
   section to find available versions and patches.
 </p>
 
-Alternatively, you can use Hackdex's built-in browser patcher to apply the patch using your own linked Pokémon Silver ROM: https://www.hackdex.app/hack/pokemon-silver-perfect-randomizer
+Alternatively, you can use Hackdex's built-in browser patcher. Link your own clean Pokémon Silver ROM once, and Hackdex will cache it locally on your device so it never leaves your browser. Click "Agree and patch," and your browser will automatically apply the patch and download the finished ROM: https://www.hackdex.app/hack/pokemon-silver-perfect-randomizer
 
 <h2>🛠️ Tool Credits</h2>
 
